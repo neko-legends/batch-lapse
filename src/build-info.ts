@@ -1,2 +1,2 @@
-export const APP_VERSION = "26.11.9";
-export const BUILD_HASH = "36e7e381";
+export const APP_VERSION = "26.12.3";
+export const BUILD_HASH = "0ff4377d";

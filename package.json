@@ -1,7 +1,7 @@
 {
   "name": "batchlapse",
   "private": true,
-  "version": "26.11.9",
+  "version": "26.12.3",
   "license": "MIT",
   "type": "module",
   "scripts": {
